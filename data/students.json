@@ -1,0 +1,30 @@
+{
+    "101": {
+        "name": "Asha Rao",
+        "marks": {
+            "Maths": 90.0,
+            "Science": 85.0,
+            "English": 95.0,
+            "Computer": 100.0,
+            "History": 80.0
+        },
+        "attendance": {
+            "total": 100,
+            "attended": 92
+        }
+    },
+    "102": {
+        "name": "Ravi Kumar",
+        "marks": {
+            "Maths": 80.0,
+            "Science": 60.0,
+            "English": 70.0,
+            "Computer": 55.0,
+            "History": 45.0
+        },
+        "attendance": {
+            "total": 100,
+            "attended": 70
+        }
+    }
+}

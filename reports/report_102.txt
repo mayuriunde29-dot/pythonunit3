@@ -1,0 +1,23 @@
+==============================================
+          STUDENT REPORT CARD
+==============================================
+Roll No    : 102
+Name       : Ravi Kumar
+----------------------------------------------
+Subject           Marks      Result
+----------------------------------------------
+Maths              35.0        Fail
+Science            60.0        Pass
+English            70.0        Pass
+Computer           55.0        Pass
+History            45.0        Pass
+----------------------------------------------
+Total      : 265.0 / 500
+Average    : 53.00%
+Grade      : D
+Best       : English (70.0)
+Weakest    : Maths (35.0)
+Attendance : 70/100 = 70.00%
+Result     : FAIL
+Remark     : Attendance below 75% - shortage
+==============================================
